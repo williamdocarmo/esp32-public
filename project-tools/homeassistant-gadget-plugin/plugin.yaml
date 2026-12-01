@@ -1,0 +1,10 @@
+name: homeassistant-gadget-readonly
+label: Home Assistant Read-only
+kind: standalone
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: Profile-scoped read-only Home Assistant state tools; no services or device controls.
+author: Local ESP32 integration
+license: MIT
+tags: [home-assistant, read-only, gadget]

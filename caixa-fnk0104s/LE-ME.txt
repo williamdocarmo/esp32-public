@@ -1,0 +1,48 @@
+CAIXA FNK0104S v1 — IMPRESSAO E MONTAGEM
+
+FICHEIROS (pasta stl/, ja orientados para a mesa)
+ 1. teste_encaixe_frente.stl  118,4 x 82,4 x 10 mm   (imprimir primeiro)
+ 2. frente_corpo.stl          118,4 x 82,4 x 30 mm
+ 3. tampa_traseira.stl        118,4 x 82,4 x 21,8 mm
+
+FATIADOR
+ - PETG (ou PLA para o teste). Camada 0,2 mm, 3 perimetros, 20 % de enchimento.
+ - Sem suportes. Brim opcional na tampa.
+ - Compensacao de pe de elefante ligada (a face do ecra assenta na mesa).
+ - Volume solido: frente 37,2 cm3 / tampa 28,8 cm3 / teste 18 cm3
+   (em PETG, no maximo ~47 g / ~37 g / ~23 g com 100 % de enchimento).
+
+TESTE DE ENCAIXE (antes das pecas completas)
+ - A placa entra sem forcar entre as quatro cantoneiras.
+ - A imagem do ecra fica toda visivel na janela.
+ - O furo pequeno fica sobre o MIC da placa.
+ Se algo falhar, ajustar a medida em gerar_caixa.py e voltar a gerar.
+
+MATERIAL
+ - 4 parafusos M3 x 10 auto-roscantes para plastico, cabeca escareada.
+ - Espuma EVA autocolante de 3 mm: 4 quadrados de 7 x 7 mm (pontas dos pilares).
+ - Fita dupla-face de espuma para a bateria e o altifalante.
+ - Opcional: fita de velcro de 12 mm pelas ranhuras ao lado da bateria.
+ - Bateria: YELUFT 3,7 V 3000 mAh com Micro JST 1.25 (Amazon.es B0F18QM8SJ),
+   65 x 35 x 10 mm. Ja traz a ficha certa; nao e preciso soldar.
+
+MONTAGEM
+ 1. Pousar a frente com o ecra para baixo. Encaixar a placa com o vidro
+    contra o aro e o USB-C virado para a abertura lateral.
+ 2. Colar a espuma EVA no topo dos 4 pilares da tampa.
+ 3. Colar o altifalante no berco com a face de som virada para a grelha.
+ 4. Confirmar a polaridade da bateria ANTES de ligar (a placa nao tem + e -
+    marcados junto ao BAT). Colar a bateria no berco, fios para o lado aberto.
+ 5. Ligar o altifalante (SPEAKER) e a bateria (BAT). Os fios passam pelas
+    aberturas dos bercos; nada deve ficar entalado entre pilares e PCB.
+ 6. Fechar a tampa (o labio interior alinha) e apertar os 4 parafusos sem forcar.
+ 7. RESET e BOOT: carregar com um palito pelos furos da tampa.
+ Cartao microSD: retirar a tampa para trocar.
+
+SEGURANCA DA BATERIA
+ - Pack 1S protegido (3,7 V nominal, carga ate 4,2 V). Nao usar 2S nem LiHV.
+ - MX1.25 nao e JST-PH2.0. O nome LP103454 nao garante a ficha nem a polaridade.
+ - Nenhum parafuso nem pilar toca na bateria. Nao comprimir a bolsa.
+ - Nao ha medicao de consumo; nao se promete autonomia.
+
+ORIGEM DAS MEDIDAS: ver MEDIDAS-DA-UNIDADE.md.

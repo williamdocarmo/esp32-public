@@ -1,0 +1,10 @@
+name: azure-speech-gadget
+label: Azure Speech for Gadget
+kind: tool
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: Azure Speech recognition and streaming speech output for the agent profile.
+author: Local ESP32 integration
+license: MIT
+tags: [voice, speech, azure]

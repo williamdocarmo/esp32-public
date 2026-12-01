@@ -1,0 +1,14 @@
+/.venv/
+/.secrets/
+/backups/
+/backup-fabrica/
+/firmwares/
+/tmp/
+__pycache__/
+*.swp
+.DS_Store
+/.pio-venv/
+/project-tools/*.log
+/painel-residente/secrets.h
+
+/painel-residente/dualboot_local.h

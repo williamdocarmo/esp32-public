@@ -1,0 +1,6 @@
+{
+  "title": "Freenove FNK0104S 4-inch (experimental)",
+  "summary": "ST7796 480x320, FT6336U touch, ES8311 microphone and speaker",
+  "docs": "docs/hardware.md#freenove-fnk0104s",
+  "ready_made": true
+}

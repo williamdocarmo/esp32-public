@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1117.6 427.2" class="desenho" role="img" aria-label="Desenho cotado da caixa FNK0104S">
+<defs><marker id="seta" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9 z" class="ponta"/></marker></defs>
+<style>.peca{fill:var(--d-peca,#dfe7ee);stroke:var(--d-linha,#1d2a36);stroke-width:2}.tampa{fill:var(--d-tampa,#c9d5df);stroke:var(--d-linha,#1d2a36);stroke-width:2}.janela{fill:var(--d-vazio,#ffffff);stroke:var(--d-linha,#1d2a36);stroke-width:1.6}.fina{fill:none;stroke:var(--d-linha,#1d2a36);stroke-width:0.8}.oculta{fill:none;stroke:var(--d-oculta,#6b7c8c);stroke-width:1.2;stroke-dasharray:6 4}.furo{fill:var(--d-vazio,#ffffff);stroke:var(--d-linha,#1d2a36);stroke-width:1}.cota{stroke:var(--d-cota,#c2410c);stroke-width:1.1;fill:none}.ext{stroke:var(--d-cota,#c2410c);stroke-width:0.6}.ponta{fill:var(--d-cota,#c2410c)}text{font-family:"IBM Plex Mono",ui-monospace,monospace;fill:var(--d-texto,#1d2a36)}.titulo{font-size:15px;font-weight:600;letter-spacing:.04em}.tm{font-size:14px}.ts{font-size:11.5px;fill:var(--d-oculta,#55626e)}.tc{font-size:12.5px;fill:var(--d-cota,#c2410c)}</style>
+<text class="titulo" x="277.6" y="56" text-anchor="middle">FRENTE — vista do lado do ecrã</text>
+<rect class="peca" x="100" y="100" width="355.2" height="247.2" rx="18"/>
+<rect class="fina" x="145.6" y="135.1" width="264" height="177" rx="9"/>
+<rect class="janela" x="148.6" y="138.1" width="258" height="171" rx="6"/>
+<text class="tm" x="277.6" y="217.6" text-anchor="middle">janela do ecrã</text>
+<text class="ts" x="277.6" y="235.6" text-anchor="middle">86 × 57 mm (chanfro 1 mm)</text>
+<rect class="oculta" x="115.6" y="133.6" width="324" height="180" rx="9"/>
+<circle class="oculta" cx="117.1" cy="330.1" r="9.8"/>
+<circle class="oculta" cx="117.1" cy="117.1" r="9.8"/>
+<circle class="oculta" cx="438.1" cy="330.1" r="9.8"/>
+<circle class="oculta" cx="438.1" cy="117.1" r="9.8"/>
+<circle class="furo" cx="133.3" cy="177.4" r="6"/>
+<text class="ts" x="131.3" y="199.4" text-anchor="middle">MIC</text>
+<rect class="oculta" x="448.6" y="203.4" width="6.6" height="40.5"/>
+<text class="ts" x="463.2" y="227.6" text-anchor="start">USB-C</text>
+<line class="cota" x1="100" y1="80" x2="455.2" y2="80" marker-start="url(#seta)" marker-end="url(#seta)"/>
+<line class="ext" x1="100" y1="100" x2="100" y2="76"/>
+<line class="ext" x1="455.2" y1="100" x2="455.2" y2="76"/>
+<text class="tc" x="277.6" y="75" text-anchor="middle">118,4 mm</text>
+<line class="cota" x1="80" y1="347.2" x2="80" y2="100" marker-start="url(#seta)" marker-end="url(#seta)"/>
+<line class="ext" x1="100" y1="347.2" x2="76" y2="347.2"/>
+<line class="ext" x1="100" y1="100" x2="76" y2="100"/>
+<text class="tc" x="74" y="223.6" text-anchor="middle" transform="rotate(-90 74 223.6)">82,4 mm</text>
+<line class="cota" x1="148.6" y1="369.2" x2="406.6" y2="369.2" marker-start="url(#seta)" marker-end="url(#seta)"/>
+<line class="ext" x1="148.6" y1="309.1" x2="148.6" y2="373.2"/>
+<line class="ext" x1="406.6" y1="309.1" x2="406.6" y2="373.2"/>
+<text class="tc" x="277.6" y="364.2" text-anchor="middle">janela 86</text>
+<text class="ts" x="277.6" y="395.2" text-anchor="middle">tracejado: PCB 108 × 60 e pilares dos parafusos (por dentro)</text>
+<text class="titulo" x="722.8" y="56" text-anchor="middle">TAMPA — vista por trás</text>
+<rect class="peca" x="545.2" y="100" width="355.2" height="247.2" rx="18"/>
+<rect class="oculta" x="605.8" y="123.1" width="108" height="201" rx="6"/>
+<text class="tm" x="659.8" y="219.6" text-anchor="middle">bateria</text>
+<text class="ts" x="659.8" y="235.6" text-anchor="middle">65 × 35 × 10</text>
+<rect class="oculta" x="752.8" y="163.6" width="84" height="120" rx="9"/>
+<circle class="furo" cx="826.3" cy="270.9" r="3"/>
+<circle class="furo" cx="826.3" cy="260.4" r="3"/>
+<circle class="furo" cx="826.3" cy="249.9" r="3"/>
+<circle class="furo" cx="826.3" cy="239.4" r="3"/>
+<circle class="furo" cx="826.3" cy="228.9" r="3"/>
+<circle class="furo" cx="826.3" cy="218.4" r="3"/>
+<circle class="furo" cx="826.3" cy="207.9" r="3"/>
+<circle class="furo" cx="826.3" cy="197.4" r="3"/>
+<circle class="furo" cx="826.3" cy="186.9" r="3"/>
+<circle class="furo" cx="826.3" cy="176.4" r="3"/>
+<circle class="furo" cx="815.8" cy="270.9" r="3"/>
+<circle class="furo" cx="815.8" cy="260.4" r="3"/>
+<circle class="furo" cx="815.8" cy="249.9" r="3"/>
+<circle class="furo" cx="815.8" cy="239.4" r="3"/>
+<circle class="furo" cx="815.8" cy="228.9" r="3"/>
+<circle class="furo" cx="815.8" cy="218.4" r="3"/>
+<circle class="furo" cx="815.8" cy="207.9" r="3"/>
+<circle class="furo" cx="815.8" cy="197.4" r="3"/>
+<circle class="furo" cx="815.8" cy="186.9" r="3"/>
+<circle class="furo" cx="815.8" cy="176.4" r="3"/>
+<circle class="furo" cx="805.3" cy="270.9" r="3"/>
+<circle class="furo" cx="805.3" cy="260.4" r="3"/>
+<circle class="furo" cx="805.3" cy="249.9" r="3"/>
+<circle class="furo" cx="805.3" cy="239.4" r="3"/>
+<circle class="furo" cx="805.3" cy="228.9" r="3"/>
+<circle class="furo" cx="805.3" cy="218.4" r="3"/>
+<circle class="furo" cx="805.3" cy="207.9" r="3"/>
+<circle class="furo" cx="805.3" cy="197.4" r="3"/>
+<circle class="furo" cx="805.3" cy="186.9" r="3"/>
+<circle class="furo" cx="805.3" cy="176.4" r="3"/>
+<circle class="furo" cx="794.8" cy="270.9" r="3"/>
+<circle class="furo" cx="794.8" cy="260.4" r="3"/>
+<circle class="furo" cx="794.8" cy="249.9" r="3"/>
+<circle class="furo" cx="794.8" cy="239.4" r="3"/>
+<circle class="furo" cx="794.8" cy="228.9" r="3"/>
+<circle class="furo" cx="794.8" cy="218.4" r="3"/>
+<circle class="furo" cx="794.8" cy="207.9" r="3"/>
+<circle class="furo" cx="794.8" cy="197.4" r="3"/>
+<circle class="furo" cx="794.8" cy="186.9" r="3"/>
+<circle class="furo" cx="794.8" cy="176.4" r="3"/>
+<circle class="furo" cx="784.3" cy="270.9" r="3"/>
+<circle class="furo" cx="784.3" cy="260.4" r="3"/>
+<circle class="furo" cx="784.3" cy="249.9" r="3"/>
+<circle class="furo" cx="784.3" cy="239.4" r="3"/>
+<circle class="furo" cx="784.3" cy="228.9" r="3"/>
+<circle class="furo" cx="784.3" cy="218.4" r="3"/>
+<circle class="furo" cx="784.3" cy="207.9" r="3"/>
+<circle class="furo" cx="784.3" cy="197.4" r="3"/>
+<circle class="furo" cx="784.3" cy="186.9" r="3"/>
+<circle class="furo" cx="784.3" cy="176.4" r="3"/>
+<circle class="furo" cx="773.8" cy="270.9" r="3"/>
+<circle class="furo" cx="773.8" cy="260.4" r="3"/>
+<circle class="furo" cx="773.8" cy="249.9" r="3"/>
+<circle class="furo" cx="773.8" cy="239.4" r="3"/>
+<circle class="furo" cx="773.8" cy="228.9" r="3"/>
+<circle class="furo" cx="773.8" cy="218.4" r="3"/>
+<circle class="furo" cx="773.8" cy="207.9" r="3"/>
+<circle class="furo" cx="773.8" cy="197.4" r="3"/>
+<circle class="furo" cx="773.8" cy="186.9" r="3"/>
+<circle class="furo" cx="773.8" cy="176.4" r="3"/>
+<circle class="furo" cx="763.3" cy="270.9" r="3"/>
+<circle class="furo" cx="763.3" cy="260.4" r="3"/>
+<circle class="furo" cx="763.3" cy="249.9" r="3"/>
+<circle class="furo" cx="763.3" cy="239.4" r="3"/>
+<circle class="furo" cx="763.3" cy="228.9" r="3"/>
+<circle class="furo" cx="763.3" cy="218.4" r="3"/>
+<circle class="furo" cx="763.3" cy="207.9" r="3"/>
+<circle class="furo" cx="763.3" cy="197.4" r="3"/>
+<circle class="furo" cx="763.3" cy="186.9" r="3"/>
+<circle class="furo" cx="763.3" cy="176.4" r="3"/>
+<text class="ts" x="794.8" y="155.6" text-anchor="middle">grelha do altifalante</text>
+<rect class="furo" x="723.3" y="202.6" width="7.5" height="42" rx="2"/>
+<rect class="furo" x="588.9" y="202.6" width="7.5" height="42" rx="2"/>
+<circle class="furo" cx="572.5" cy="178.6" r="6.9"/>
+<text class="ts" x="582.5" y="182.6" text-anchor="start">RESET</text>
+<circle class="furo" cx="572.5" cy="264.1" r="6.9"/>
+<text class="ts" x="582.5" y="268.1" text-anchor="start">BOOT</text>
+<circle class="fina" cx="883.3" cy="330.1" r="9.9"/>
+<circle class="furo" cx="883.3" cy="330.1" r="5.1"/>
+<circle class="fina" cx="883.3" cy="117.1" r="9.9"/>
+<circle class="furo" cx="883.3" cy="117.1" r="5.1"/>
+<circle class="fina" cx="562.3" cy="330.1" r="9.9"/>
+<circle class="furo" cx="562.3" cy="330.1" r="5.1"/>
+<circle class="fina" cx="562.3" cy="117.1" r="9.9"/>
+<circle class="furo" cx="562.3" cy="117.1" r="5.1"/>
+<text class="ts" x="722.8" y="369.2" text-anchor="middle">4 × M3 × 10 auto-roscante, cabeça escareada</text>
+<text class="ts" x="722.8" y="387.2" text-anchor="middle">RESET / BOOT: carregar com um palito pelos furos Ø4,6</text>
+<text class="titulo" x="1019" y="56" text-anchor="middle">CORTE LATERAL</text>
+<rect class="peca" x="970.4" y="100" width="90" height="247.2" rx="6"/>
+<rect class="tampa" x="1060.4" y="100" width="7.2" height="247.2" rx="3"/>
+<rect class="janela" x="988.4" y="203.4" width="25.5" height="40.5" rx="5"/>
+<text class="ts" x="1001.2" y="197.4" text-anchor="middle">USB-C</text>
+<rect class="oculta" x="976.4" y="133.6" width="15" height="180"/>
+<rect class="oculta" x="991.4" y="133.6" width="4.8" height="180"/>
+<rect class="oculta" x="1024.4" y="163.6" width="36" height="120"/>
+<text class="ts" x="983.9" y="127.6" text-anchor="middle">LCD</text>
+<line class="cota" x1="970.4" y1="80" x2="1067.6" y2="80" marker-start="url(#seta)" marker-end="url(#seta)"/>
+<line class="ext" x1="970.4" y1="100" x2="970.4" y2="76"/>
+<line class="ext" x1="1067.6" y1="100" x2="1067.6" y2="76"/>
+<text class="tc" x="1019" y="75" text-anchor="middle">32,4 mm</text>
+<line class="cota" x1="970.4" y1="373.2" x2="1060.4" y2="373.2" marker-start="url(#seta)" marker-end="url(#seta)"/>
+<line class="ext" x1="970.4" y1="347.2" x2="970.4" y2="377.2"/>
+<line class="ext" x1="1060.4" y1="347.2" x2="1060.4" y2="377.2"/>
+<text class="tc" x="1015.4" y="368.2" text-anchor="middle">corpo 30</text>
+<text class="tc" x="1019" y="395.2" text-anchor="middle">+ tampa 2,4</text>
+</svg>

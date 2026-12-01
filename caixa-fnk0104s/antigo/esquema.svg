@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940">
+<rect width="1440" height="940" fill="#101821"/>
+<g font-family="Arial,sans-serif" fill="#e8eff5">
+<text x="64" y="65" font-size="31" font-weight="bold">FNK0104S · Caixa com bateria e altifalante</text>
+<text x="64" y="102" font-size="18" fill="#f8c976">ESTUDO PARAMÉTRICO · SEM ESCALA · MEDIDAS POR CONFIRMAR</text>
+<rect x="62" y="144" width="770" height="626" rx="24" fill="#192632" stroke="#3c5265"/>
+<text x="90" y="187" font-size="24" font-weight="bold">Interior da tampa traseira</text>
+<rect x="112" y="228" width="665" height="430" rx="26" fill="#263644" stroke="#8b9fac" stroke-width="3"/>
+<g fill="#101821" stroke="#9eacb9" stroke-width="3"><circle cx="139" cy="255" r="12"/><circle cx="750" cy="255" r="12"/><circle cx="139" cy="631" r="12"/><circle cx="750" cy="631" r="12"/></g>
+<rect x="197" y="275" width="243" height="324" rx="15" fill="none" stroke="#e8b15b" stroke-width="3" stroke-dasharray="9 6"/>
+<rect x="210" y="288" width="217" height="285" rx="9" fill="#e5bd6c"/>
+<rect x="194" y="414" width="249" height="31" rx="6" fill="#b4c1cc"/>
+<text x="228" y="346" font-size="21" fill="#252d32" font-weight="bold">EEMB LP103454</text>
+<text x="231" y="378" font-size="20" fill="#252d32">3,7 V · 2000 mAh</text>
+<text x="230" y="514" font-size="17" fill="#252d32">55 × 34,5 × 10,3 mm</text>
+<text x="233" y="545" font-size="16" fill="#252d32">pack exato a confirmar</text>
+<path d="M300 288v-32h155v-27" fill="none" stroke="#e57c73" stroke-width="5"/>
+<text x="467" y="251" font-size="16" fill="#e57c73">Passagem de fios</text>
+<rect x="506" y="299" width="200" height="266" rx="28" fill="#131d27" stroke="#8fa7b8" stroke-width="5"/>
+<rect x="520" y="313" width="172" height="238" rx="22" fill="#304b5a"/>
+<g fill="#8ab0c5"><circle cx="551" cy="399" r="5"/><circle cx="551" cy="421" r="5"/><circle cx="551" cy="443" r="5"/><circle cx="551" cy="465" r="5"/><circle cx="573" cy="377" r="5"/><circle cx="573" cy="399" r="5"/><circle cx="573" cy="421" r="5"/><circle cx="573" cy="443" r="5"/><circle cx="573" cy="465" r="5"/><circle cx="573" cy="487" r="5"/><circle cx="595" cy="377" r="5"/><circle cx="595" cy="399" r="5"/><circle cx="595" cy="421" r="5"/><circle cx="595" cy="443" r="5"/><circle cx="595" cy="465" r="5"/><circle cx="595" cy="487" r="5"/><circle cx="617" cy="377" r="5"/><circle cx="617" cy="399" r="5"/><circle cx="617" cy="421" r="5"/><circle cx="617" cy="443" r="5"/><circle cx="617" cy="465" r="5"/><circle cx="617" cy="487" r="5"/><circle cx="639" cy="377" r="5"/><circle cx="639" cy="399" r="5"/><circle cx="639" cy="421" r="5"/><circle cx="639" cy="443" r="5"/><circle cx="639" cy="465" r="5"/><circle cx="639" cy="487" r="5"/><circle cx="661" cy="399" r="5"/><circle cx="661" cy="421" r="5"/><circle cx="661" cy="443" r="5"/><circle cx="661" cy="465" r="5"/></g>
+<text x="541" y="586" font-size="20">Altifalante</text>
+<text x="499" y="615" font-size="16" fill="#b7c8d6">≈ 38 × 28 mm · espessura 12 mm</text>
+<text x="104" y="701" font-size="18" fill="#b7c8d6">Bateria e speaker lado a lado; guias sem apertar a célula.</text>
+<text x="104" y="735" font-size="18" fill="#b7c8d6">A placa fica numa camada separada, à frente desta tampa.</text>
+<rect x="864" y="144" width="514" height="626" rx="24" fill="#192632" stroke="#3c5265"/>
+<text x="894" y="187" font-size="24" font-weight="bold">Construção por camadas</text>
+<rect x="911" y="236" width="415" height="46" rx="9" fill="#3f7183"/>
+<text x="936" y="266" font-size="19">Frente com abertura para o vidro</text>
+<path d="M1118 291v33" stroke="#869eae" stroke-width="2"/>
+<rect x="911" y="334" width="415" height="46" rx="9" fill="#386453"/>
+<text x="951" y="364" font-size="19">PCB apoiada nos próprios furos</text>
+<path d="M1118 390v33" stroke="#869eae" stroke-width="2"/>
+<rect x="911" y="433" width="415" height="112" rx="9" fill="#283a49" stroke="#7e94a7" stroke-dasharray="6 5"/>
+<text x="944" y="472" font-size="19">Folga para componentes e fios</text>
+<text x="969" y="507" font-size="18" fill="#b7c8d6">Sem pressão no flex ou no vidro</text>
+<path d="M1118 555v33" stroke="#869eae" stroke-width="2"/>
+<rect x="911" y="598" width="201" height="57" rx="8" fill="#e5bd6c"/>
+<text x="974" y="633" font-size="19" fill="#252d32">Bateria</text>
+<rect x="1127" y="598" width="199" height="57" rx="8" fill="#304b5a"/>
+<text x="1178" y="633" font-size="19">Speaker</text>
+<rect x="911" y="667" width="415" height="46" rx="9" fill="#607787"/>
+<text x="967" y="697" font-size="19">Tampa com grelha e fixações</text>
+<text x="64" y="824" font-size="23" font-weight="bold">Antes de imprimir</text>
+<text x="64" y="861" font-size="19" fill="#b7c8d6">Confirmar PCB, furos, janela, alturas, portas USB-C/SD/BOOT/RESET e medidas do altifalante.</text>
+<text x="64" y="895" font-size="19" fill="#b7c8d6">Conferir o pack completo, a ficha MX1,25 e a polaridade; capacidade no anúncio: 2000 mAh, não 2000 Ah.</text>
+</g></svg>

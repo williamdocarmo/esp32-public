@@ -1,0 +1,32 @@
+{
+  "frente_corpo": {
+    "dimensoes_mm": [
+      118.4,
+      82.4,
+      30.0
+    ],
+    "volume_cm3": 37.2,
+    "triangulos": 4012,
+    "estanque": true
+  },
+  "tampa_traseira": {
+    "dimensoes_mm": [
+      118.4,
+      82.4,
+      21.8
+    ],
+    "volume_cm3": 29.0,
+    "triangulos": 23434,
+    "estanque": true
+  },
+  "teste_encaixe_frente": {
+    "dimensoes_mm": [
+      118.4,
+      82.4,
+      10.0
+    ],
+    "volume_cm3": 18.0,
+    "triangulos": 2800,
+    "estanque": true
+  }
+}
